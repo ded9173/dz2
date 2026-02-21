@@ -1,0 +1,14 @@
+[
+  {
+    "type": "full",
+    "timestamp": "2026-02-12T09:31:40.117032",
+    "filename": "full_20260212_120000.db",
+    "path": "backups/full/full_20260212_120000.db"
+  },
+  {
+    "type": "incremental",
+    "timestamp": "2026-02-12T09:31:40.118032",
+    "filename": "incremental_20260212_130000.db",
+    "path": "backups/incremental/incremental_20260212_130000.db"
+  }
+]
